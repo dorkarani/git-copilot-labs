@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipes - FoodFlow</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-brand">
+                    <h1>🍽️ FoodFlow</h1>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="recipes.html" class="active">Recipes</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Our Recipes</h1>
+                <p>Explore our collection of delicious recipes</p>
+            </div>
+        </section>
+
+        <section class="recipes-section">
+            <div class="container">
+                <div class="filter-bar">
+                    <input type="text" id="searchInput" class="search-box" placeholder="Search recipes...">
+                    <select id="categoryFilter" class="filter-select">
+                        <option value="">All Categories</option>
+                        <option value="breakfast">Breakfast</option>
+                        <option value="lunch">Lunch</option>
+                        <option value="dinner">Dinner</option>
+                        <option value="dessert">Dessert</option>
+                    </select>
+                </div>
+
+                <div class="recipe-grid">
+                    <article class="recipe-card">
+                        <div class="recipe-image">
+                            <img src="https://via.placeholder.com/300x200?text=Pancakes" alt="Pancakes">
+                        </div>
+                        <div class="recipe-content">
+                            <span class="category">Breakfast</span>
+                            <h3>Fluffy Pancakes</h3>
+                            <p>Perfect fluffy pancakes for breakfast</p>
+                            <div class="recipe-meta">
+                                <span class="time">⏱️ 20 min</span>
+                                <span class="difficulty">⭐ Easy</span>
+                            </div>
+                            <a href="recipe-detail.html?id=4" class="btn btn-secondary">View Recipe</a>
+                        </div>
+                    </article>
+
+                    <article class="recipe-card">
+                        <div class="recipe-image">
+                            <img src="https://via.placeholder.com/300x200?text=Caesar+Salad" alt="Caesar Salad">
+                        </div>
+                        <div class="recipe-content">
+                            <span class="category">Lunch</span>
+                            <h3>Caesar Salad</h3>
+                            <p>Fresh and crispy Caesar salad</p>
+                            <div class="recipe-meta">
+                                <span class="time">⏱️ 15 min</span>
+                                <span class="difficulty">⭐ Easy</span>
+                            </div>
+                            <a href="recipe-detail.html?id=5" class="btn btn-secondary">View Recipe</a>
+                        </div>
+                    </article>
+
+                    <article class="recipe-card">
+                        <div class="recipe-image">
+                            <img src="https://via.placeholder.com/300x200?text=Beef+Steak" alt="Beef Steak">
+                        </div>
+                        <div class="recipe-content">
+                            <span class="category">Dinner</span>
+                            <h3>Perfect Beef Steak</h3>
+                            <p>Restaurant-quality beef steak at home</p>
+                            <div class="recipe-meta">
+                                <span class="time">⏱️ 30 min</span>
+                                <span class="difficulty">⭐⭐ Medium</span>
+                            </div>
+                            <a href="recipe-detail.html?id=6" class="btn btn-secondary">View Recipe</a>
+                        </div>
+                    </article>
+
+                    <article class="recipe-card">
+                        <div class="recipe-image">
+                            <img src="https://via.placeholder.com/300x200?text=Brownies" alt="Brownies">
+                        </div>
+                        <div class="recipe-content">
+                            <span class="category">Dessert</span>
+                            <h3>Fudgy Brownies</h3>
+                            <p>Decadent and fudgy brownies</p>
+                            <div class="recipe-meta">
+                                <span class="time">⏱️ 40 min</span>
+                                <span class="difficulty">⭐ Easy</span>
+                            </div>
+                            <a href="recipe-detail.html?id=7" class="btn btn-secondary">View Recipe</a>
+                        </div>
+                    </article>
+
+                    <article class="recipe-card">
+                        <div class="recipe-image">
+                            <img src="https://via.placeholder.com/300x200?text=Vegetable+Soup" alt="Vegetable Soup">
+                        </div>
+                        <div class="recipe-content">
+                            <span class="category">Dinner</span>
+                            <h3>Vegetable Soup</h3>
+                            <p>Healthy and warming vegetable soup</p>
+                            <div class="recipe-meta">
+                                <span class="time">⏱️ 35 min</span>
+                                <span class="difficulty">⭐ Easy</span>
+                            </div>
+                            <a href="recipe-detail.html?id=8" class="btn btn-secondary">View Recipe</a>
+                        </div>
+                    </article>
+
+                    <article class="recipe-card">
+                        <div class="recipe-image">
+                            <img src="https://via.placeholder.com/300x200?text=Ice+Cream" alt="Ice Cream">
+                        </div>
+                        <div class="recipe-content">
+                            <span class="category">Dessert</span>
+                            <h3>Homemade Ice Cream</h3>
+                            <p>Creamy homemade ice cream</p>
+                            <div class="recipe-meta">
+                                <span class="time">⏱️ 20 min + Chilling</span>
+                                <span class="difficulty">⭐⭐ Medium</span>
+                            </div>
+                            <a href="recipe-detail.html?id=9" class="btn btn-secondary">View Recipe</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 FoodFlow. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

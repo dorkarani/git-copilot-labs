@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodFlow - Food Blogging Platform</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-brand">
+                    <h1>🍽️ FoodFlow</h1>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="recipes.html">Recipes</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Welcome to FoodFlow</h2>
+                <p>Discover delicious recipes and cooking inspiration</p>
+                <a href="recipes.html" class="btn btn-primary">Explore Recipes</a>
+            </div>
+        </section>
+
+        <!-- Featured Recipes -->
+        <section class="featured">
+            <div class="container">
+                <h2>Featured Recipes</h2>
+                <div class="recipe-grid">
+                    <article class="recipe-card">
+                        <div class="recipe-image">
+                            <img src="https://via.placeholder.com/300x200?text=Pasta+Carbonara" alt="Pasta Carbonara">
+                        </div>
+                        <div class="recipe-content">
+                            <h3>Pasta Carbonara</h3>
+                            <p>Classic Italian pasta with creamy sauce</p>
+                            <div class="recipe-meta">
+                                <span class="time">⏱️ 30 min</span>
+                                <span class="difficulty">⭐ Easy</span>
+                            </div>
+                            <a href="recipe-detail.html?id=1" class="btn btn-secondary">View Recipe</a>
+                        </div>
+                    </article>
+
+                    <article class="recipe-card">
+                        <div class="recipe-image">
+                            <img src="https://via.placeholder.com/300x200?text=Chocolate+Cake" alt="Chocolate Cake">
+                        </div>
+                        <div class="recipe-content">
+                            <h3>Chocolate Cake</h3>
+                            <p>Rich and moist chocolate delight</p>
+                            <div class="recipe-meta">
+                                <span class="time">⏱️ 45 min</span>
+                                <span class="difficulty">⭐⭐ Medium</span>
+                            </div>
+                            <a href="recipe-detail.html?id=2" class="btn btn-secondary">View Recipe</a>
+                        </div>
+                    </article>
+
+                    <article class="recipe-card">
+                        <div class="recipe-image">
+                            <img src="https://via.placeholder.com/300x200?text=Grilled+Salmon" alt="Grilled Salmon">
+                        </div>
+                        <div class="recipe-content">
+                            <h3>Grilled Salmon</h3>
+                            <p>Healthy and delicious grilled fish</p>
+                            <div class="recipe-meta">
+                                <span class="time">⏱️ 25 min</span>
+                                <span class="difficulty">⭐ Easy</span>
+                            </div>
+                            <a href="recipe-detail.html?id=3" class="btn btn-secondary">View Recipe</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="newsletter">
+            <div class="container">
+                <h2>Subscribe to Our Newsletter</h2>
+                <p>Get the latest recipes delivered to your inbox</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 FoodFlow. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
